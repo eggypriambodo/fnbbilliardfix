@@ -58,7 +58,7 @@ class _ListPesananState extends State<ListPesanan> {
                                   if (item['description'] != null &&
                                       item['description']!.isNotEmpty)
                                     ConstrainedBox(
-                                      constraints: BoxConstraints(
+                                      constraints: const BoxConstraints(
                                           maxWidth:
                                               200), // Adjust the width as needed
                                       child: Text(

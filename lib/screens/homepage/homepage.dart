@@ -1,6 +1,6 @@
 import 'package:billiardfnb/screens/admin/admin.dart';
 import 'package:billiardfnb/screens/history/history.dart';
-import 'package:billiardfnb/screens/order/order_main.dart';
+import 'package:billiardfnb/screens/homepage/order/order_main.dart';
 import 'package:flutter/material.dart';
 
 class Homepage extends StatefulWidget {

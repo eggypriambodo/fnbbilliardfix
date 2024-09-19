@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 class MenuCard extends StatelessWidget {
   final Map<String, dynamic> item; // Item data
 
-  const MenuCard({Key? key, required this.item}) : super(key: key);
+  const MenuCard({super.key, required this.item});
 
   void _showQuantityDialog(BuildContext context) {
     int quantity = 1; // Default quantity

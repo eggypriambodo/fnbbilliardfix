@@ -1,6 +1,6 @@
 import 'package:billiardfnb/helpers/db/fake_db.dart';
-import 'package:billiardfnb/screens/order/chart.dart';
-import 'package:billiardfnb/screens/order/menu.dart';
+import 'package:billiardfnb/screens/homepage/order/chart.dart';
+import 'package:billiardfnb/screens/homepage/order/menu.dart';
 import 'package:billiardfnb/screens/pembayaran/pembayaran.dart';
 import 'package:billiardfnb/style/styles.dart';
 import 'package:flutter/material.dart';
@@ -66,7 +66,7 @@ class _OrderPageState extends State<OrderPage> {
         // Navigate to CardDetailPembayaran if there are items in the order
         Navigator.push(
           context,
-          MaterialPageRoute(builder: (context) => Pembayaran()),
+          MaterialPageRoute(builder: (context) => const Pembayaran()),
         );
       }
     }
